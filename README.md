@@ -10,6 +10,8 @@ software projects.
 
 - [Jecode](https://github.com/giovannijecha/jecode) — a terminal coding agent in
   Rust that uses OpenRouter to work on project files and run commands.
+- [Inference](https://github.com/giovannijecha/inference) — a native Rust engine
+  for running language models locally.
 
 ## Contact
 
